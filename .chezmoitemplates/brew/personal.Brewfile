@@ -30,3 +30,6 @@ brew "mingw-w64"
 
 # auto-synced from Mac on 2026-10-17
 cask "mgba-app"
+
+# auto-synced from Mac on 2026-10-26
+cask "docker-desktop"
