@@ -76,3 +76,7 @@ cask "tableplus"
 mas "WireGuard", id: 1451685025
 tap "felixkratz/formulae"
 tap "minio/stable"
+
+# auto-synced from EIT-G52N0TQKM3 on 2026-10-31
+brew "chart-testing"
+brew "kubeconform"
