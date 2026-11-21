@@ -33,3 +33,6 @@ cask "mgba-app"
 
 # auto-synced from Mac on 2026-10-26
 cask "docker-desktop"
+
+# auto-synced from Pauls-MacBook-Pro-9 on 2026-11-21
+cask "skenmy/boswell/boswell"
